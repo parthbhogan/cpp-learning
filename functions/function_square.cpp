@@ -6,5 +6,5 @@ int square(int n) {
 
 }
 int main(){
-    cout<<square(10);
+    cout<<square(7);
 }

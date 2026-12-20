@@ -6,7 +6,7 @@ int addTwoNumbers(int a, int b) {
 }
 
 int main() {
-    int result = addTwoNumbers(5, 3);
+    int result = addTwoNumbers(15, 25);
     cout << "The sum is: " << result << endl;
     return 0;
 }
