@@ -6,10 +6,10 @@ int main(){
     int c= 32;
 
     int *ptr=&a;
-    if(a>b&&a>c){
+    if(a>=b&&a>=c){
         ptr=&a;
     }
-    else if(b>a&&b>c){
+    else if(b>=a&&b>=c){
         ptr=&b;
     }
     else{
