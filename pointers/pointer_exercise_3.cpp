@@ -1,0 +1,18 @@
+#include<iostream>
+using namespace  std;
+int main(){
+    int arr[5]={5,10,15,20,25};
+
+    int* ptr= arr;
+    cout<<*ptr<<endl;
+
+    ptr += 2;
+    cout<<*ptr<<endl;
+
+    ptr += 2;
+    cout<<*ptr<<endl;
+
+    ptr--;
+    cout<<*ptr<<endl;
+    return 0;
+}
