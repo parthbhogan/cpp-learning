@@ -9,24 +9,29 @@ int main(){
     int left=0;
     int right=8;
 while(left<right){
-    for(int j=left;j<right;j++){
-        if(arr[j]%2==0){ 
-            left=j;
-            break;        
-        }
+    int l = left;
+    int r = right;
+    while(l < right && arr[l] % 2 != 0){
+    l++;
     }
-    for(int i=right;i>left;i--){
-        if(arr[i]%2==0){
-            right=i;
-            break;
 
-        }
+    while(r > left && arr[r] % 2 != 0){
+    r--;
     }
-    int temp=arr[left];
-    arr[left]=arr[right];
-    arr[right]=temp;
+    if(l < r){
+    int temp = arr[l];
+    arr[l] = arr[r];
+    arr[r] = temp;
 
-    left++;
-    right--;
+    left = l + 1;
+    right = r - 1;
 }
+else{
+    break;
+}
+    }
+for(int i=0;i<9;i++){
+    cout<<arr[i]<<" ";
+}
+return 0;
 }
